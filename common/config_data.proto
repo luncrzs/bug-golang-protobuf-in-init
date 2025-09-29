@@ -1,0 +1,17 @@
+syntax = "proto3";
+package common;
+
+option go_package = "./;common";
+
+message ConfigData {
+    map<string, ResultItem> result_map = 1;
+}
+
+message ResultItem {
+    float number = 1;
+    repeated ResultRow list = 2;
+}
+
+message ResultRow {
+    repeated int32 items = 1;
+}
